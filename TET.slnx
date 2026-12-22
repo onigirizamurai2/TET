@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TET/TET.vcxproj" Id="e819d9a4-c139-4114-be65-f5452e530f8a" />
+</Solution>
